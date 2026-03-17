@@ -1,0 +1,9 @@
+{
+  "pythonPath": "C:/Users/dmin/AppData/Local/Programs/Python/Python311/python.exe",
+  "venvPath": "C:/Users/dmin/AppData/Roaming/Python/Python311/site-packages",
+  "extraPaths": [
+    "C:/Users/dmin/AppData/Roaming/Python/Python311/site-packages",
+    "C:/Users/dmin/AppData/Local/Programs/Python/Python311/Lib/site-packages"
+  ],
+  "typeCheckingMode": "basic"
+}

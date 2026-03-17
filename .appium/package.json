@@ -1,0 +1,1 @@
+{"name":"local-appium-home","private":true,"dependencies":{"appium-uiautomator2-driver":"file:node_modules/appium-uiautomator2-driver"}}

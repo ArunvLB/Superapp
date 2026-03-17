@@ -1,0 +1,15 @@
+﻿schemaRev: 4
+drivers:
+  uiautomator2:
+    pkgName: appium-uiautomator2-driver
+    version: 3.10.0
+    installType: local
+    installSpec: F:\\SolwerMobileApp\\.appium\\node_modules\\appium-uiautomator2-driver
+    appiumVersion: "^2.4.1 || ^3.0.0-beta.0"
+    mainClass: AndroidUiautomator2Driver
+    automationName: UiAutomator2
+    platformNames:
+      - Android
+    scripts:
+      reset: scripts/reset.js
+plugins: {}
